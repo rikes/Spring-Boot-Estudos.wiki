@@ -1,0 +1,1 @@
+Ferramentas necessárias e configurações a serem aplicadas para o desenvolvimento deste projeto.
